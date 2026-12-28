@@ -29,7 +29,7 @@
   <!-- IMPRESSUM -->
   <section id="impressum">
     <h2>Impressum</h2>
-    <p><strong>Angaben gemäß § 5 TMG</strong></p>
+    <p><strong>Angaben gemäß § 5 DDG</strong></p>
     <p>
       App Labs One<br>
       Christian Lenz<br>
@@ -40,8 +40,6 @@
       E-Mail: <a href="mailto:welcome@applabs.one">welcome@applabs.one</a>
     </p>
     <p><strong>Streitschlichtung</strong><br>
-    Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:
-    <a href="https://ec.europa.eu/consumers/odr" target="_blank">https://ec.europa.eu/consumers/odr</a>.
     Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
   </section>
 
@@ -49,29 +47,59 @@
   <section id="datenschutz">
     <h2>Datenschutzerklärung</h2>
     <h3>1. Verantwortlicher</h3>
-    <p>
-      App Labs One / Christian Lenz<br>
-      c/o Block Services<br>
-      Stuttgarter Str. 106<br>
-      70736 Fellbach<br>
-      Deutschland<br>
-      E-Mail: <a href="mailto:welcome@applabs.one">welcome@applabs.one</a>
-    </p>
-
-    <h3>2. Erhebung und Speicherung personenbezogener Daten</h3>
-    <p><strong>Lokale Speicherung:</strong> Ihre Dokumente, Scans und Metadaten werden standardmäßig lokal auf Ihrem Gerät gespeichert. Es werden keine Daten automatisch in die Cloud übertragen.</p>
-    <p><strong>KI-Funktionen (optional):</strong> Wenn Sie die KI-Analyse nutzen, werden Textinhalte der Dokumente temporär an KI-Dienstleister übermittelt. Diese Daten werden nach der Verarbeitung sofort gelöscht und nicht zum Training von KI-Modellen verwendet.</p>
-    <p><strong>Account-Daten:</strong> Bei der Registrierung speichern wir Ihre E-Mail-Adresse sicher über unseren Authentifizierungs-Provider (Supabase, gehostet in der EU).</p>
-    <p><strong>WebDAV-Synchronisation (optional):</strong> Wenn Sie die WebDAV-Synchronisation aktivieren, werden Ihre Daten auf dem von Ihnen angegebenen Server gespeichert. Wir haben keinen Zugriff auf diese Daten.</p>
-
-    <h3>3. Weitergabe von Daten</h3>
-    <p>Eine Übermittlung Ihrer persönlichen Daten an Dritte findet nur statt, wenn Sie Ihre ausdrückliche Einwilligung erteilt haben oder dies für die Abwicklung von In-App-Käufen erforderlich ist (Apple App Store / Google Play Store / RevenueCat).</p>
-
-    <h3>4. Ihre Rechte (DSGVO)</h3>
-    <p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16 DSGVO), Löschung (Art. 17 DSGVO) und Datenübertragbarkeit (Art. 20 DSGVO). Kontaktieren Sie uns unter: <a href="mailto:welcome@applabs.one">welcome@applabs.one</a></p>
-
-    <h3>5. Datensicherheit</h3>
-    <p>Die App verwendet verschlüsselte Verbindungen (HTTPS/TLS) für alle Serververbindungen. Lokale Daten werden durch die Sicherheitsmechanismen Ihres Betriebssystems geschützt.</p>
+    <p>App Labs One / Christian Lenz<br>
+    c/o Block Services<br>
+    Stuttgarter Str. 106<br>
+    70736 Fellbach, Deutschland<br>
+    E-Mail: <a href="mailto:welcome@applabs.one">welcome@applabs.one</a></p>
+    <h3>2. Verarbeitete Daten</h3>
+    <ul>
+      <li><strong>Kontodaten:</strong> E-Mail-Adresse, verschlüsseltes Passwort. Bei Anmeldung mit Apple oder Google stattdessen: eine Kennung, die E-Mail-Adresse und, sofern übermittelt, Name und Profilbild von diesem Dienst</li>
+      <li><strong>Dokumente:</strong> Hochgeladene Dateien, OCR-extrahierter Text</li>
+      <li><strong>Metadaten:</strong> Kategorien, Fristen, Vorgangsmappen (vom Nutzer bestätigt)</li>
+      <li><strong>Sekretär:</strong> Zusammenfassungen beendeter Gespräche</li>
+      <li><strong>Zustimmung zur KI:</strong> Wann Sie sie erteilt und gegebenenfalls widerrufen haben</li>
+      <li><strong>Käufe:</strong> Eine Kennung Ihres Kontos, ob und bis wann Sie ein Abo haben, und Ihre Käufe. Ihre Zahlungsdaten erhalten wir nicht</li>
+      <li><strong>Technische Daten:</strong> Ruft die App unseren Server auf, werden dort die IP-Adresse, der Zeitpunkt und Angaben zu Gerät und Anfrage verarbeitet</li>
+      <li><strong>Bankumsätze:</strong> Eine ausgewählte CSV-Datei Ihrer Bank wird auf Ihrem Gerät ausgewertet. Nur wenn Sie sie ablegen, wird sie wie ein Dokument in Ihrem Konto gespeichert. Stellen Sie danach dem Sekretär oder zum Dokument eine Frage, erhält Google Auszüge daraus oder den Text</li>
+    </ul>
+    <h3>3. Zwecke und Rechtsgrundlagen</h3>
+    <ul>
+      <li><strong>Bereitstellung der App</strong> (Konto, Speichern und Verwalten der Dokumente, Abo): Vertragserfüllung, Art. 6 Abs. 1 lit. b DSGVO</li>
+      <li><strong>Verarbeitung durch die KI:</strong> Ihre Einwilligung, Art. 6 Abs. 1 lit. a DSGVO, und, soweit Ihre Dokumente besondere Kategorien personenbezogener Daten wie Gesundheitsdaten enthalten, Ihre ausdrückliche Einwilligung nach Art. 9 Abs. 2 lit. a DSGVO</li>
+      <li><strong>Sicherheit des Dienstes</strong> (technische Daten, Schutz vor Missbrauch): unser berechtigtes Interesse an einem sicheren Betrieb, Art. 6 Abs. 1 lit. f DSGVO</li>
+    </ul>
+    <p>Werbe- und Analysedienste setzen wir nicht ein. Für ein Konto brauchen Sie eine E-Mail-Adresse oder eine Anmeldung mit Apple oder Google; alle weiteren Angaben sind freiwillig.</p>
+    <p>Die Anmeldung mit Apple oder Google ist freiwillig; der jeweilige Dienst erfährt dabei, dass Sie sich bei ClearStack anmelden, und es gilt seine Datenschutzerklärung. Ihre Dokumente werden für die Anmeldung nicht an ihn übermittelt.</p>
+    <h3>4. KI-Verarbeitung</h3>
+    <p>An die KI wird nichts übermittelt, bevor Sie in der App zugestimmt haben. Ohne Zustimmung können Sie Dokumente weiterhin ablegen und die Angaben selbst eintragen. Ihre Zustimmung können Sie jederzeit in den Einstellungen unter „KI von Google“ widerrufen; die Verarbeitung bis dahin bleibt rechtmäßig.</p>
+    <p>Haben Sie zugestimmt, gilt: Zum Auslesen und Einordnen werden hochgeladene Dokumente an Google (Gemini API) übermittelt. Nutzen Sie den Sekretär, werden auch das laufende Gespräch, angehängte Bilder, Ihre offenen Fristen, Mappennamen, Namen, Kurzbeschreibungen und Textauszüge Ihrer neuesten Dokumente, der Text eines Dokuments, nach dem Sie fragen oder aus dem eine Kündigung vorbereitet wird, Auszüge aus weiteren, auch älteren Dokumenten, wenn Ihre Frage mehrere betrifft, die Notizen des Sekretärs über Sie und die Zusammenfassung Ihres letzten Gesprächs dorthin übermittelt. Stellen Sie Fragen zu einem Dokument oder lassen Sie eine Antwort entwerfen, werden der Text dieses Dokuments, Ihre Fragen, das Gespräch dazu und Ihre Angaben zum Antwortbrief ebenfalls an Google übermittelt. Nach den Bedingungen von Google werden diese Daten nicht zur Verbesserung der Google-Produkte verwendet; Google protokolliert sie für begrenzte Zeit, um Missbrauch zu erkennen. Die Verarbeitung kann auch außerhalb der Europäischen Union stattfinden. Die Vorschläge der KI sind unverbindlich, automatisierte Entscheidungen im Sinne von Art. 22 DSGVO finden nicht statt.</p>
+    <p>In Briefen stehen oft auch andere Personen. Laden Sie bitte nur Dokumente hoch, die Sie verarbeiten lassen dürfen.</p>
+    <h3>5. Empfänger und Länder außerhalb der EU</h3>
+    <p>Diese Dienstleister verarbeiten Daten in unserem Auftrag (Art. 28 DSGVO):</p>
+    <ul>
+      <li><strong>Supabase Pte. Ltd.,</strong> Singapur: Anmeldung, Datenbank, Dateispeicher und Server-Funktionen. Datenbank und Dateien liegen in Irland. Zugriffe aus Ländern außerhalb der EU, etwa für den Support, sind durch die Standardvertragsklauseln der EU-Kommission abgesichert</li>
+      <li><strong>Google Cloud EMEA Limited,</strong> Irland: KI (Gemini API). Daten können auch in anderen Ländern verarbeitet werden, darunter in den USA. Abgesichert ist das durch das EU-U.S. Data Privacy Framework oder Standardvertragsklauseln</li>
+      <li><strong>RevenueCat, Inc.,</strong> USA: Verwaltung der Abos. Beim Start der App erhält der Dienst eine Kennung Ihres Kontos, Kaufdaten und technische Daten wie IP-Adresse und Angaben zum Gerät, aber keine Dokumente. Abgesichert ist das durch Standardvertragsklauseln</li>
+    </ul>
+    <p>Käufe wickelt Apple in eigener Verantwortung ab. Eine Kopie der Garantien erhalten Sie auf Anfrage per E-Mail von uns.</p>
+    <h3>6. Speicherung &amp; Löschung</h3>
+    <p>Daten werden gespeichert, bis Sie sie oder Ihr Konto löschen. Gelöschte Dokumente liegen bis zu 30 Tage im Papierkorb und lassen sich in dieser Zeit wiederherstellen. Danach werden sie automatisch endgültig gelöscht, spätestens beim nächsten nächtlichen Lauf. Sie können sie im Papierkorb auch sofort endgültig löschen. Löschen Sie Ihr Konto, werden alle Daten darin entfernt. In Sicherungskopien unseres Dienstleisters können gelöschte Daten noch für begrenzte Zeit enthalten sein, bis diese überschrieben werden. Gespräche mit dem Sekretär liegen bis zu 30 Tage auf Ihrem Gerät. Ein Datenexport ist jederzeit über die Kontoeinstellungen möglich.</p>
+    <h3>7. Weitergabe durch Sie</h3>
+    <p>Über „Teilen“ und die Exportfunktionen können Sie Dokumente, Texte und Daten an andere Apps weitergeben, auch an KI-Apps. Was Sie an wen weitergeben, entscheiden allein Sie. Wir erfahren nicht, welche App Sie auswählen. Für die weitere Verarbeitung dort ist der gewählte Anbieter verantwortlich, es gilt dessen Datenschutzerklärung. Lässt sich eine Datei nicht direkt teilen, bieten wir nach Rückfrage einen Link an; er ist eine Stunde lang gültig und kann von jedem geöffnet werden, der ihn hat.</p>
+    <h3>8. Ihre Rechte</h3>
+    <ul>
+      <li>Auskunft (Art. 15 DSGVO)</li>
+      <li>Berichtigung (Art. 16 DSGVO)</li>
+      <li>Löschung (Art. 17 DSGVO)</li>
+      <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
+      <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
+      <li>Widerspruch (Art. 21 DSGVO)</li>
+      <li>Widerruf einer Einwilligung jederzeit mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO)</li>
+    </ul>
+    <p>Anfragen per E-Mail an <a href="mailto:welcome@applabs.one">welcome@applabs.one</a>.</p>
+    <h3>9. Aufsichtsbehörde</h3>
+    <p>Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO). Für uns zuständig ist Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg.</p>
   </section>
 
   <!-- AGB -->
@@ -81,7 +109,7 @@
     <p>Diese AGB gelten für die Nutzung der App "ClearStack", angeboten von App Labs One / Christian Lenz, c/o Block Services, Stuttgarter Str. 106, 70736 Fellbach.</p>
 
     <h3>§ 2 Leistungsgegenstand</h3>
-    <p>ClearStack ist eine Software zur digitalen Dokumentenverwaltung, Fristenüberwachung und KI-gestützten Analyse von Dokumenten. Die App wird in einer kostenfreien Basisversion sowie in einer kostenpflichtigen Pro-Version angeboten.</p>
+    <p>ClearStack ist eine Software zur digitalen Dokumentenverwaltung, Fristenüberwachung und KI-gestützten Analyse von Dokumenten. ClearStack ist kein revisionssicheres Archiv im Sinne der GoBD (Grundsätze zur ordnungsmäßigen Führung und Aufbewahrung von Büchern, Aufzeichnungen und Unterlagen in elektronischer Form). Wer gesetzlich zur Aufbewahrung verpflichtet ist, muss die Originale zusätzlich an anderer Stelle aufbewahren. ClearStack richtet sich an Personen ab 18 Jahren. Die App wird in einer kostenfreien Basisversion sowie in einer kostenpflichtigen Pro-Version angeboten.</p>
 
     <h3>§ 3 Haftungsbeschränkung</h3>
     <p>Der Anbieter übernimmt keine Gewähr für die Richtigkeit der durch die KI extrahierten Daten (z.B. Fristen, Beträge, Kategorien). Der Nutzer ist verpflichtet, alle erkannten Daten selbst zu prüfen. ClearStack ersetzt keine steuerliche, rechtliche oder finanzielle Beratung.</p>
@@ -95,7 +123,7 @@
 
   <footer>
     <p>© 2026 App Labs One / Christian Lenz – ClearStack. Alle Rechte vorbehalten.</p>
-    <p>Letzte Aktualisierung: April 2026</p>
+    <p>Letzte Aktualisierung: Dezember 2026</p>
   </footer>
 
 </body>
